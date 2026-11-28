@@ -1,0 +1,33 @@
+{
+  "title": "State-Dependent Perspective Transformation (SDPT) Engine v7.0: Software Architecture and Empirical Calibration",
+  "description": "Official reference implementation and empirical validation suite for SDPT v7.0 (Al-Qanun fil-Manzar wal-Nazar). Formulates a computable 9-dimensional state vector transformation from objective reality M into subjective perception N.",
+  "creators": [
+    {
+      "name": "Narejo, Muhammad Yousha",
+      "affiliation": "Independent Scholar, Karachi, Pakistan",
+      "orcid": "0009-0004-1814-7884"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "SDPT",
+    "Cognitive Science",
+    "Artificial General Intelligence",
+    "Perspective Transformation",
+    "Critical Realism",
+    "Al-Qanun fil-Manzar wal-Nazar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24618388",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24627350",
+      "relation": "isIdenticalTo",
+      "scheme": "doi"
+    }
+  ]
+}
