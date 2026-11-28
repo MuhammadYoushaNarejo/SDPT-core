@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Narejo"
+    given-names: "Muhammad Yousha"
+    orcid: "https://orcid.org/0009-0004-1814-7884"
+title: "SDPT-core: Official Python Reference Engine for Al-Qanun fil-Manzar wal-Nazar (SDPT Model v7.0)"
+version: "v7.0.0"
+doi: "10.5281/zenodo.24627350"
+date-released: 2026-11-28
+url: "https://github.com/MuhammadYoushaNarejo/SDPT-core"
