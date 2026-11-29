@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdpt-core"
+version = "7.0.0"
+authors = [
+  { name="Muhammad Yousha Narejo" },
+]
+description = "Official Python Reference Engine for State-Dependent Perspective Transformation (SDPT v7.0)"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "numpy>=1.21.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/MuhammadYoushaNarejo/SDPT-core"
+"Software DOI" = "10.5281/zenodo.24627350"
+"Technical Monograph DOI" = "10.5281/zenodo.24618388"
